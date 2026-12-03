@@ -513,7 +513,7 @@ https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
 http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8
 #EXTINF:-1 group-title="General"  tvg-logo="https://tinyurl.com/mr2dec8v",Medina Live
 https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
-#EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",A Sports
+#EXTINF:-1 group-title="SPORTS | CRICKET"  tvg-logo="https://tinyurl.com/mr2dec8v",A Sports
 https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",Cricket Gold
 https://d1nj4u39ja4cn0.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/418.m3u8
@@ -533,7 +533,7 @@ https://nhl-firetv.amagi.tv/playlist.m3u8
 https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8
 #EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",Sports First TV
 https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8
-#EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",Star Sports 2
+#EXTINF:-1 group-title="SPORTS | CRICKET"  tvg-logo="https://tinyurl.com/mr2dec8v",Star Sports 2
 https://tvsen7.aynaott.com/ssport2hd/index.m3u8
 #EXTINF:-1 group-title="General"  tvg-logo="https://tinyurl.com/mr2dec8v",AMC
 https://tvsen6.aynaott.com/amc/index.m3u8
@@ -1201,7 +1201,7 @@ https://d3d85c7qkywguj.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d2
 http://rd.gavinping.top:8188/rtp/238.200.200.131:5540
 #EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",FOX Sports
 https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
-#EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",Fox Sports 501
+#EXTINF:-1 group-title="SPORTS | CRICKET"  tvg-logo="https://tinyurl.com/mr2dec8v",Fox Sports 501
 https://1716770.3259760803.growthtry.com/live/1Aoen7elp5/IgMJ60tmAa/4748.ts?token=ShJcU0BbQQNHXAAMD1BUDFsEAQMDVFNYBwNTBFBRAAJTBFUCBFZXXQEbGBpEF0dcWF1vWQIXXlUGVlobRxFAV0NvXVYRCUEIUggCDwBTFxUbRFldAxdeUAZbVAZRUQAFCRwWQlpXQQNHCg0OBFEHDRscElUeQQETXwMOaAEBRVtSVRYIXUYPVUkbW1ZoB1BUWF5UElwXVEMdQAtEFUYJEHB0ehJnVg9cBlZZGhtBV1BNQlFEAxdeQwVQWg5HSBFRXkVaRkFKQQNHe3AaG0FQQU1VXkMPWgpDC0AWREdIEVtCb0ZXQEcRXARUUUoVWRcJGxwSXQdNOwJeDAxSBhBaXV9DFggRAkEVR1RbVl4XWktmQFlURA9GVAVWVABWRh8QREVdVhEJQQwBXVZZBwBTCw8CBVJXU1JVCQcDB1dXUgoJVg0EC1YFGxg=
 #EXTINF:-1 group-title="General"  tvg-logo="https://tinyurl.com/mr2dec8v",FrankenPlus
 https://stream01.welocal.stream/stream/fhd-frankenplus_119/ngrp:stream_all/playlist.m3u8
@@ -1283,7 +1283,7 @@ http://91.235.165.117:8001/play/a07x/index.m3u8
 http://91.235.165.117:8001/play/a07y/index.m3u8
 #EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",Prima Sport 4
 http://91.235.165.117:8001/play/a080/index.m3u8
-#EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",PTV Sports
+#EXTINF:-1 group-title="SPORTS | CRICKET"  tvg-logo="https://tinyurl.com/mr2dec8v",PTV Sports
 https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8
 #EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",RACER International
 https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
@@ -1303,13 +1303,13 @@ http://rr2.vip2ip.com/~301736870633659706B394B427A6F/63395/hls/pl.m3u8
 http://rr2.vip2ip.com/~301736870633659706B394B427A6F/82731/hls/pl.m3u8
 #EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",Setanta Sport Qazaqstan
 http://rr2.vip2ip.com/~301736870633659706B394B427A6F/29837/hls/pl.m3u8
-#EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",Setanta Sports
+#EXTINF:-1 group-title="SPORTS | CRICKET"  tvg-logo="https://tinyurl.com/mr2dec8v",Setanta Sports
 http://ott.watch/stream/D3FX33QMIH1/313.m3u8
-#EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",Setanta Sports 1
+#EXTINF:-1 group-title="SPORTS | CRICKET"  tvg-logo="https://tinyurl.com/mr2dec8v",Setanta Sports 1
 http://v.cdntv.online/video_error/block.m3u8
-#EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",Setanta Sports 2
+#EXTINF:-1 group-title="SPORTS | CRICKET"  tvg-logo="https://tinyurl.com/mr2dec8v",Setanta Sports 2
 http://ott.watch/stream/D3FX33QMIH1/235.m3u8
-#EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",Setanta Sports 3
+#EXTINF:-1 group-title="SPORTS | CRICKET"  tvg-logo="https://tinyurl.com/mr2dec8v",Setanta Sports 3
 http://85.117.61.84/setanta3/index.m3u8
 #EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",Sky Sport LaLiga
 http://179.60.224.196:8000/play/a0i7/index.m3u8
@@ -1339,21 +1339,21 @@ https://rgelive.akamaized.net/hls/live/2043095/live3/playlist.m3u8
 https://3b2e4bb903c844b19644082fd2c9c096.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/pegasus-prod/platforms/019fcd98-a710-7649-840b-7a5fac9dd2b3/platformChannels/01a13efe-0c51-7065-ae30-cf1e68fd0cb7/sessions/a57957d7-e75b-4fbd-8021-42d65f797ec6/master.m3u8?aws.sessionId=190ed413-ba83-443d-961d-b5973bd17ba4&country=at&ads%3Aifa=%7BPSID%7D&ads%3Aoptout=%7BTARGETOPT%7D&ads%3Aapp_name=%7BAPP_NAME%7D&ads%3Aapp_domain=%7BAPP_DOMAIN%7D&ads%3Aconsent=%7BTC_STRING%7D&pegasus-channelId=01a06696-52f1-726e-a826-594d3d6ba82c&pegasus-liveEventsEnabled=true
 #EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",Sports Grid
 https://tvsen6.aynaott.com/SportsGrid/index.m3u8
-#EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",Star Sports 1 Hindi
+#EXTINF:-1 group-title="SPORTS | CRICKET"  tvg-logo="https://tinyurl.com/mr2dec8v",Star Sports 1 Hindi
 https://starsportshindiii.pages.dev/index.m3u8
 #EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",Swerve Sports
 https://linear-253.frequency.stream/dist/stirr/253/hls/master/playlist.m3u8
-#EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",T Sports
+#EXTINF:-1 group-title="SPORTS | CRICKET"  tvg-logo="https://tinyurl.com/mr2dec8v",T Sports
 https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8
 #EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",talkSPORT
 https://tvsen6.aynaott.com/talkSPORT/index.m3u8
-#EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",Ten Sports
+#EXTINF:-1 group-title="SPORTS | CRICKET"  tvg-logo="https://tinyurl.com/mr2dec8v",Ten Sports
 https://1716770.3259760803.growthtry.com/live/1Aoen7elp5/IgMJ60tmAa/98.ts?token=ShJcU0BbQQNHAVcIUwEBXwoBAAlSU1RTAFRQA1dUBgVSVQwEBQUFDwQbGBpEF0dcWF1vWQIXXlgJTkBCFgFBbVhUFggRAlQIUw4DCBVPF01QXVUSXARTWAdTVgJRXQAeE0BdVhEJQQtcCAYAAVEXFRtVSEQDRwoAXT0GUhMNUFcTClpHX19PGwpXa1xSDlRXXRIKElYXSENYERIVX0Zydn8QYFdfVgBWCBsYGlUKQUtYRFUSXBdWUAZVQBtHB1xHX0RGSxEJQXshGxgaUhtBXFdDWV8IF15DRRFAG0cNQG1DVUdGQVYCVABLFgIVUxcVG11RSDlWCw9fBwFDDAtdQRMKFgMRH0FUClddTFgRaklQVBIKRABVUAhVWhVJRkZHWFQWCBEGVFtWWAFcB1YGWwsDUVUFUFRWU1dTBFcCCwsCUVYHVxEe
 #EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",TIGO SPORTS
 http://45.228.234.30:16000/play/a03p/index.m3u8
-#EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",TNT Sports 1
+#EXTINF:-1 group-title="SPORTS | CRICKET"  tvg-logo="https://tinyurl.com/mr2dec8v",TNT Sports 1
 https://tvsen5.aynaott.com/asdfadsf/index.m3u8
-#EXTINF:-1 group-title="Sports"  tvg-logo="https://tinyurl.com/mr2dec8v",TNT Sports Premium
+#EXTINF:-1 group-title="SPORTS | CRICKET"  tvg-logo="https://tinyurl.com/mr2dec8v",TNT Sports Premium
 http://205.235.6.29:8000/play/a104/index.m3u8
 #EXTINF:-1 group-title="General"  tvg-logo="https://tinyurl.com/mr2dec8v",TUDN MX
 https://c2db48053a1a4878a10724f6bc3bd32f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-357-ZONATUDNUS-VIZIO_PARTNER/mt/vizio/357/hls/master/playlist.m3u8
