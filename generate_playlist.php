@@ -1,6 +1,6 @@
 <?php
 
-$defaultUrl = 'https://liljnnprtqwoimmsjuhy.supabase.co/storage/v1/object/public/IPTV-Network/IPTV-NETWORK/19-11-26-Link-1_B.m3u';
+$defaultUrl = 'https://liljnnprtqwoimmsjuhy.supabase.co/storage/v1/object/public/IPTV-Network/Skym3u.dev/01-12-26-Link-3_E.m3u';
 $playlistUrl = getenv('M3U_SOURCE_URL') ?: $defaultUrl;
 $outputFile = getenv('M3U_OUTPUT_FILE') ?: __DIR__ . '/playlist.m3u';
 $categoriesDir = getenv('M3U_CATEGORIES_DIR') ?: __DIR__ . '/categories';
