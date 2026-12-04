@@ -5,9 +5,9 @@ A Sports
 ptv sports
 ptv sport
 star sports 
-star sports 1
-star sports 2
-star sports 3
+star sports 
+star sports 
+star sports 
 ten sports 
 ten cricket 
 Ten Sports
@@ -21,6 +21,6 @@ Sony ten 1 hd
 Sony ten 2 hd
 Sony ten 3 hd
 Sony ten 5 hd
-star sports 1 hd
-star sports 2 hd
+star sports  
+star sports 
 
